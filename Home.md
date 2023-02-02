@@ -1,11 +1,9 @@
-local 세팅 가이드
-======
+Local 세팅 가이드
+======================
 
 > ### 1. application.properties 설정
  - login시 사용자 정보 및 db정보를 조회할 수 있는 db를 세팅해야한다.
  - 현재 postgreSQL로 설정되어있음.
-
------
 
 > ### 2. POSTMAN collection
  - postman collection 정보 아래 json import
@@ -246,7 +244,6 @@ local 세팅 가이드
 }
 ```
 
------
 
 > ### 3. build.gradle 설정
  1) dependencies 설정 "2023-02-02 기준"
@@ -257,6 +254,4 @@ local 세팅 가이드
     runtimeOnly 'org.postgresql:postgresql'
 ```
  - 차 후 resources를 통해 driver를 관리할 예정
-
------
 
